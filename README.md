@@ -1,5 +1,7 @@
 # Awesome-Service-Rate-Pricing-Management
 
+> **The definitive curated list of Service Rate & Pricing Management tools** for field service businesses (HVAC, plumbing, electrical, contracting). Compare SaaS platforms & open-source alternatives for **price books, flat-rate pricing, dynamic markup engines, schedule of rates, and quoting workflows**.
+
 ## Top Service Rate & Pricing Management Ecosystem
 
 ![Banner](assets/banner.svg)
@@ -18,9 +20,23 @@
 
 ---
 
+## 🎯 Quick Navigation
+
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [SaaS/Hosted Platforms Comparison Table](#saashosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+- [Star History](#star-history)
+- [Support](#support)
+
+---
+
 ## Sector Overview & Market Dynamics
 
 The **Field Service Management (FSM) software market** is estimated at **$4.5–5.5 billion globally (2024)**, growing at ~12–14% CAGR. The **pricing & quoting sub-segment** (price books, dynamic markup engines, flat-rate catalogs) represents a specialized layer atop core FSM. The sector is **moderately concentrated** at the enterprise tier (ServiceTitan, Simpro dominate large contractors) but **highly fragmented** in the SMB/mid-market where Jobber, Housecall Pro, Tradify, Fergus, and ServiceM8 compete. No single vendor owns >25% of the total addressable market, and switching costs are moderate—data portability (price books, customer rate sheets) remains a key friction point.
+
+**Keywords**: field service management software, price book management, flat rate pricing, service quoting tools, HVAC pricing software, plumbing estimating, electrical contractor pricing, dynamic pricing engine, material markup calculator.
 
 ---
 
